@@ -19,17 +19,17 @@
 
 ![DeepSeek 开机动画预览](deepseek/docs/preview.jpg)
 
-## 快速安装（以 Claude 为例）
+## 快速安装
 
-### macOS
+### macOS · Codex 开机动画
 
-需要 macOS 13 或更新（Apple 芯片和 Intel 都行）。打开「终端」，粘贴这一行，回车：
+在 macOS 13 或更新版本上，打开「终端」运行以下命令。安装包支持 Apple 芯片和 Intel。
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/wynneceles/ai-boot-animations/main/claude/web-install.sh | zsh
+curl -fsSL https://raw.githubusercontent.com/zonda-xu/ai-boot-animations/main/codex/web-install.sh | /bin/zsh
 ```
 
-几秒钟就装好，菜单栏右边（电池左边）出现 ✨，并弹出设置窗口。不需要装 Xcode。
+安装器下载本仓库编译好的 Codex 开机动画，校验后安装到当前用户的应用程序目录。升级会保留原有设置。[Codex 安装与设置](codex/README.md#macos)
 
 <details>
 <summary>想自己从源码编译？</summary>
@@ -37,14 +37,14 @@ curl -fsSL https://raw.githubusercontent.com/wynneceles/ai-boot-animations/main/
 需要 Xcode 命令行工具（没有的话先运行 `xcode-select --install`）：
 
 ```bash
-git clone https://github.com/wynneceles/ai-boot-animations.git
-cd ai-boot-animations/claude
+git clone https://github.com/zonda-xu/ai-boot-animations.git
+cd ai-boot-animations/codex
 ./install.sh
 ```
 
 </details>
 
-### Windows 10 / 11
+### Windows 10 / 11（Claude 示例）
 
 打开「PowerShell」（开始菜单搜索 PowerShell），粘贴这一行，回车：
 
@@ -56,7 +56,7 @@ cd ai-boot-animations/claude
 
 会下载约 48MB，用 Windows 自带的编译器现场编译（不用装任何 SDK），装到**剩余空间最大的非系统盘**（例如 `D:\AIBootAnimations\ClaudeBootAnimation`，只有 C 盘时才装 C 盘；想自己指定位置，先运行 `$env:CBA_DIR='E:\某个文件夹'` 再粘贴安装命令），右下角托盘出现 ✨ 并弹出设置窗口。
 
-## 菜单栏 ✨ 能干什么
+## Claude 菜单栏 ✨ 能干什么
 
 装好后菜单栏（Windows 是右下角托盘）常驻一个小星星 ✨，点开就能调，**拖动时立刻生效**：
 
@@ -84,4 +84,4 @@ cd ai-boot-animations/claude
 
 ---
 
-**English:** Boot animations for AI desktop apps on macOS and Windows. Each one is a small menu-bar helper that overlays the app's window with an intro, then fades into a translucent, click-through looping background, without modifying the app itself. One-line install: `curl -fsSL https://raw.githubusercontent.com/wynneceles/ai-boot-animations/main/claude/web-install.sh | zsh` (macOS 13+, Apple Silicon or Intel). Windows 10/11: in PowerShell, `irm https://raw.githubusercontent.com/wynneceles/ai-boot-animations/main/claude/windows/web-install.ps1 | iex`.
+**English** — Boot animations for AI desktop apps on macOS and Windows. Each one is a small menu-bar helper that overlays the app's window with an intro, then fades into a translucent, click-through looping background, without modifying the app itself. On macOS 13 or later, install this fork’s Codex build for Apple silicon or Intel with `curl -fsSL https://raw.githubusercontent.com/zonda-xu/ai-boot-animations/main/codex/web-install.sh | /bin/zsh`. For the Claude example on Windows 10/11, run `irm https://raw.githubusercontent.com/wynneceles/ai-boot-animations/main/claude/windows/web-install.ps1 | iex` in PowerShell.

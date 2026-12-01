@@ -21,25 +21,25 @@
 
 需要 **macOS 13 或更新**，Apple 芯片和 Intel 都行。
 
-**一行命令安装（推荐）**：打开「终端」，粘贴这一行，回车：
+**一行命令安装本仓库的 macOS 版。** 打开「终端」并运行以下命令。
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/wynneceles/ai-boot-animations/main/codex/web-install.sh | zsh
+curl -fsSL https://raw.githubusercontent.com/zonda-xu/ai-boot-animations/main/codex/web-install.sh | /bin/zsh
 ```
 
-会从本仓库的 [Releases](https://github.com/wynneceles/ai-boot-animations/releases) 下载编好的程序（约 53MB）并装好，不需要装 Xcode。
+安装器会下载并校验已编译的 1.2.11 通用版，安装到 `~/Applications/GPTBootAnimation.app`。升级会保留现有的不透明度、淡出时间和其他偏好。[安装包](https://github.com/zonda-xu/ai-boot-animations/tree/7f22d537e27e644f051bf1c72aacdebb780f04fd) · [对应源码](https://github.com/zonda-xu/ai-boot-animations/tree/b660fe549add9c2e13de1cf678402d2b28c5cf9a/codex)
 
 **从源码编译安装**：需要 Xcode 命令行工具（没有的话先运行 `xcode-select --install`）：
 
 ```bash
-git clone https://github.com/wynneceles/ai-boot-animations.git
+git clone https://github.com/zonda-xu/ai-boot-animations.git
 cd ai-boot-animations/codex
 ./install.sh
 ```
 
 装好后会弹出设置窗口。下次打开 ChatGPT 就会播放，ChatGPT 开着时菜单栏右边会出现 🌙 图标（月亮和星星）；想马上看效果，先打开 ChatGPT，再点 🌙 →「播放一次开屏动画」。
 
-不需要辅助功能、屏幕录制等任何系统授权，也不会修改 ChatGPT 本身。
+普通开屏和手动背景可以直接使用。要让对话输出自动触发动画，请在「系统设置 → 隐私与安全性 → 辅助功能」里允许「GPT 开机动画」。淡出时间可在助手的「设置窗口 → 输出动画时间」中调整。
 
 ### Windows
 
